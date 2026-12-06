@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #032c18;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+.topo {
+    background-color: #043d1b44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.topo a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px;
+}
+
+.capa {
+    background-color: #f7f452d2;
+    text-align: center;
+    padding: 20px;
+}
+
+.capa img {
+    width: 80%;
+    max-width: 700px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.capa h2 {
+    margin-top: 15px;
+}
+
+.capa p {
+    margin-top: 10px;
+}
+
+.historia, .brasil, .informacoes {
+    background-color: white;
+    width: 85%;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.historia h2, .brasil h2, .informacoes h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.historia p, .brasil p, .informacoes p {
+    line-height: 24px;
+    margin-bottom: 12px;
+}
+
+.historia img, .brasil img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    height: 300px;
+}
+
+.informacoes ul {
+    margin-left: 25px;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.rodape {
+    background-color: #087333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
